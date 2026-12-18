@@ -1,0 +1,21 @@
+# ============================================================
+#  STUDIO VOX v2.0 - DEPENDENCIAS DO PROJETO
+# ============================================================
+
+# Bibliotecas fundamentais de processamento de audio e matrizes
+numpy
+soundfile
+
+# Motores de Sintese Vocal (TTS)
+edge-tts
+gTTS
+pyttsx3
+kokoro-onnx
+piper-tts
+
+# Transcricao Inteligente (Speech-to-Text)
+SpeechRecognition
+
+# Extracao de texto de documentos PDF
+pymupdf
+pypdf

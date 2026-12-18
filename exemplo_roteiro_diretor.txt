@@ -1,0 +1,18 @@
+# ============================================================
+#  EXEMPLO DE ROTEIRO MULTI-VOZES — MODO DIRETOR STUDIO VOX
+#  Você pode alternar entre narradores e pausas no mesmo áudio!
+# ============================================================
+
+[inicio: 1.5s]
+[voz: andrew] Olá Emerson! Este é o Estúdio Studio Vox rodando em modo Diretor de Áudio.
+[pausa: 1.0s]
+[voz: francisca] Eu sou a Francisca, narrando com a voz da Microsoft Edge em português.
+[pausa: 1.0s]
+[voz: alex] E aqui é o Alex, a inteligência artificial do modelo neural Kokoro, operando cem por cento offline na sua CPU com áudio de estúdio de vinte e quatro quilohertz!
+[pausa: 1.2s]
+[voz: faber] Aqui fala o Piper Neural, modelo ultraleve e veloz para síntese de fala local sem internet.
+[pausa: 1.0s]
+[voz: maria] Para completar o time, eu sou a Maria, a voz nativa do Windows Speech rodando com latência zero!
+[pausa: 1.5s]
+[voz: andrew] Agora você tem cinco modelos gratuitos integrados e suporte total a roteiros inteligentes.
+[fim: 2.0s]

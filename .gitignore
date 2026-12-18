@@ -1,0 +1,16 @@
+# Heavy AI model weights (download locally into models/)
+models/*.onnx
+models/*.bin
+models/*.onnx.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & generated test outputs
+_temp_*
+*_transcricao.txt
+*_audio.mp3
+Texto_Digitado_*.txt
+*.zip
