@@ -465,7 +465,7 @@ async def processar(arquivo_texto, motor, voz, velocidade=1.0, lang="pt-BR"):
     print(f"║{msg:<{largura}}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
     print(f"  {Colors.YELLOW}[ARQUIVO] {t(lang, 'saved_file')}:{Colors.RESET} {os.path.basename(arquivo_saida)} ({tamanho_mb:.1f} MB)")
-    print(f"  {Colors.YELLOW}[DURACAO] {t(lang, 'final_dur')}:{Colors.RESET} {dur_audio:.1f}s (~{dur_audio/60:.1f} min)")
+    print(f"  {Colors.YELLOW}[DURAÇÃO] {t(lang, 'final_dur')}:{Colors.RESET} {dur_audio:.1f}s (~{dur_audio/60:.1f} min)")
     print(f"  {Colors.YELLOW}[LOCAL]   {t(lang, 'location')}:{Colors.RESET} {os.path.abspath(arquivo_saida)}")
     return arquivo_saida
 

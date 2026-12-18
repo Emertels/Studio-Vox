@@ -4,21 +4,21 @@
 # ============================================================
 
 LANG_ORDER = [
-    "pt-BR",
-    "en-US",
-    "es-ES",
-    "fr-FR",
-    "de-DE",
-    "it-IT",
-    "ja-JP",
-    "ko-KR",
-    "zh-CN",
-    "ru-RU",
+    "zh-CN",  # Chinese
+    "en-US",  # English
+    "fr-FR",  # French
+    "de-DE",  # German
+    "it-IT",  # Italian
+    "ja-JP",  # Japanese
+    "ko-KR",  # Korean
+    "pt-BR",  # Portuguese
+    "ru-RU",  # Russian
+    "es-ES",  # Spanish
 ]
 
 LANGUAGES = {
     "pt-BR": {
-        "name": "Portugues (Brasil)",
+        "name": "Português (Brasil)",
         "short": "PT-BR",
         "flag": "[PT-BR]",
         "stt_code": "pt-BR",
@@ -60,7 +60,7 @@ LANGUAGES = {
         },
     },
     "es-ES": {
-        "name": "Espanol (Espana / LatAm)",
+        "name": "Español (España / LatAm)",
         "short": "ES-ES",
         "flag": "[ES-ES]",
         "stt_code": "es-ES",
@@ -81,7 +81,7 @@ LANGUAGES = {
         },
     },
     "fr-FR": {
-        "name": "Francais (France)",
+        "name": "Français (France)",
         "short": "FR-FR",
         "flag": "[FR-FR]",
         "stt_code": "fr-FR",
@@ -1098,22 +1098,16 @@ def escolher_idioma_inicial(colors, default_lang="pt-BR") -> str:
     print(f"{colors.CYAN}╚{'═' * largura}╝{colors.RESET}")
     print()
 
-    for i in range(0, len(LANG_ORDER), 2):
-        left_code = LANG_ORDER[i]
-        left = LANGUAGES[left_code]
-        left_txt = f"  {i+1:2d}. {left['flag']} {left['name']}"
-        if i + 1 < len(LANG_ORDER):
-            right_code = LANG_ORDER[i + 1]
-            right = LANGUAGES[right_code]
-            right_txt = f"{i+2:2d}. {right['flag']} {right['name']}"
-            print(f"  {left_txt:<39}  {right_txt}")
-        else:
-            print(f"  {left_txt}")
+    for i, code in enumerate(LANG_ORDER, 1):
+        info = LANGUAGES[code]
+        pad = f"  {colors.GREEN}[Enter = Padrão / Default]{colors.RESET}" if code == default_lang else ""
+        print(f"    {i:2d}. {info['flag']} {info['name']}{pad}")
 
+    default_idx = LANG_ORDER.index(default_lang) + 1 if default_lang in LANG_ORDER else 1
     print()
     while True:
         try:
-            resp = input(f"  {colors.YELLOW}Language / Idioma (1-10) [Enter = 1 ({default_lang})]:{colors.RESET} ").strip()
+            resp = input(f"  {colors.YELLOW}Language / Idioma (1-10) [Enter = {default_idx} ({default_lang})]:{colors.RESET} ").strip()
             if not resp:
                 return default_lang
             if resp.isdigit():
