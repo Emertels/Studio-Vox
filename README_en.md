@@ -54,7 +54,12 @@ When you launch the script, pick your language and **the entire UI, wizard steps
 
 ## 📦 Installation & Usage
 
-1. Download the `.zip` from **Releases** (`v1.0.0`).
+### Do I need to install Python?
+- **No!** Just double-click **`converter.bat`** (or run `converter.ps1`). If Python is missing, the launcher **automatically downloads and installs the latest official Python** (adding it to `PATH`) and installs every dependency listed in `requirements.txt`.
+- Manual Python installation is only needed if you run `python texto_para_audio.py` directly or if your network/antivirus blocks the automatic download.
+
+### Step by step
+1. Download `Studio-Vox-v1.0.0.zip` from **Releases** (`v1.0.0`).
 2. Extract it anywhere on Windows.
 3. Double-click **`converter.bat`** (or run `converter.ps1`).
 4. Pick your language (1–10) and follow the guided steps.

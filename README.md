@@ -54,7 +54,12 @@ Ao iniciar o script, você escolhe o idioma e **todo o menu, etapas, motores com
 
 ## 📦 Instalação e Uso
 
-1. Baixe o `.zip` na aba **Releases** (`v1.0.0`).
+### Preciso instalar o Python?
+- **Não!** Basta dar duplo clique em **`converter.bat`** (ou executar `converter.ps1`). Se o computador não tiver Python instalado, o launcher **baixa e instala automaticamente a versão oficial mais recente do Python** (adicionando ao `PATH`) e instala todas as dependências do `requirements.txt`.
+- Você só precisa instalar o Python manualmente se quiser rodar `python texto_para_audio.py` direto no terminal ou se o download automático for bloqueado pela rede/antivírus.
+
+### Passo a passo
+1. Baixe o `Studio-Vox-v1.0.0.zip` na aba **Releases** (`v1.0.0`).
 2. Extraia a pasta em qualquer local do Windows.
 3. Dê duplo clique em **`converter.bat`** (ou execute `converter.ps1`).
 4. Escolha o idioma (1–10) e siga as etapas no terminal.
