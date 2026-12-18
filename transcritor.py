@@ -74,7 +74,7 @@ def barra_progresso_transcricao(atual, total, largura=15):
     pct = (atual / total) if total > 0 else 1.0
     preenchido = int(largura * pct)
     vazio = largura - preenchido
-    return f"{Colors.GREEN}[{'█' * preenchido}{'░' * vazio}]{Colors.RESET} {Colors.WHITE}{int(pct * 100):3d}%{Colors.RESET}"
+    return f"{Colors.GREEN}[{'#' * preenchido}{'-' * vazio}]{Colors.RESET} {Colors.WHITE}{int(pct * 100):3d}%{Colors.RESET}"
 
 
 # ==================== EXTRAÇÃO DE ÁUDIO DE VÍDEO ====================
@@ -114,7 +114,7 @@ def extrair_audio_de_video(caminho_video, lang="pt-BR"):
             caminho_mp3
         ]
         subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=True)
-        print(f"  {Colors.GREEN}[✓] {t(lang, 'saved_file')}: {os.path.basename(caminho_mp3)}{Colors.RESET}")
+        print(f"  {Colors.GREEN}[OK] {t(lang, 'saved_file')}: {os.path.basename(caminho_mp3)}{Colors.RESET}")
         return caminho_mp3
     except Exception as e:
         print(f"  {Colors.RED}[ERRO] {e}{Colors.RESET}")

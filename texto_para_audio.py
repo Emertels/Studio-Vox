@@ -161,7 +161,7 @@ def barra_progresso(atual, total, largura=16):
     pct = (atual / total) if total > 0 else 1.0
     preenchido = int(largura * pct)
     vazio = largura - preenchido
-    return f"{Colors.GREEN}[{'█' * preenchido}{'░' * vazio}]{Colors.RESET} {Colors.WHITE}{int(pct * 100):3d}%{Colors.RESET}"
+    return f"{Colors.GREEN}[{'#' * preenchido}{'-' * vazio}]{Colors.RESET} {Colors.WHITE}{int(pct * 100):3d}%{Colors.RESET}"
 
 
 def mostrar_banner(lang):
@@ -173,7 +173,7 @@ def mostrar_banner(lang):
 
     print()
     print(f"{Colors.CYAN}╔{'═' * largura}╗")
-    print(f"║  STUDIOVOX 1.0 - MULTILINGUAL VOICE & TRANSCRIPTION STUDIO              ║")
+    print(f"║  STUDIOVOX 1.0 - MULTILINGUAL VOICE & TRANSCRIPTION STUDIO               ║")
     sub = f"      {t(lang, 'banner_sub')}"
     print(f"║{sub:<{largura}}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
@@ -184,11 +184,11 @@ def mostrar_banner(lang):
     kokoro_ok = KOKORO_DISPONIVEL and os.path.exists(KOKORO_MODELO_PATH) and os.path.exists(KOKORO_VOZES_PATH) and bool(info.get("kokoro_lang"))
     piper_ok = PIPER_DISPONIVEL and os.path.exists(PIPER_MODELO_PATH) and os.path.exists(PIPER_CONFIG_PATH) and lang == "pt-BR"
 
-    st_edge = f"{Colors.GREEN}✓{Colors.RESET}" if EDGE_TTS_DISPONIVEL else f"{Colors.RED} {Colors.RESET}"
-    st_kok = f"{Colors.GREEN}✓{Colors.RESET}" if kokoro_ok else f"{Colors.GRAY}-{Colors.RESET}"
-    st_pip = f"{Colors.GREEN}✓{Colors.RESET}" if piper_ok else f"{Colors.GRAY}-{Colors.RESET}"
-    st_gtts = f"{Colors.GREEN}✓{Colors.RESET}" if GTTS_DISPONIVEL else f"{Colors.RED} {Colors.RESET}"
-    st_sapi = f"{Colors.GREEN}✓{Colors.RESET}" if PYTTSX3_DISPONIVEL else f"{Colors.RED} {Colors.RESET}"
+    st_edge = f"{Colors.GREEN}OK{Colors.RESET}" if EDGE_TTS_DISPONIVEL else f"{Colors.RED}XX{Colors.RESET}"
+    st_kok = f"{Colors.GREEN}OK{Colors.RESET}" if kokoro_ok else f"{Colors.GRAY}--{Colors.RESET}"
+    st_pip = f"{Colors.GREEN}OK{Colors.RESET}" if piper_ok else f"{Colors.GRAY}--{Colors.RESET}"
+    st_gtts = f"{Colors.GREEN}OK{Colors.RESET}" if GTTS_DISPONIVEL else f"{Colors.RED}XX{Colors.RESET}"
+    st_sapi = f"{Colors.GREEN}OK{Colors.RESET}" if PYTTSX3_DISPONIVEL else f"{Colors.RED}XX{Colors.RESET}"
 
     print(f"    1. [{st_edge}] Edge TTS      (Microsoft Neural Online)  — 9.2/10 [{t(lang, 'active') if EDGE_TTS_DISPONIVEL else t(lang, 'inactive')}]")
     print(f"    2. [{st_kok}] Kokoro TTS    (Local AI Offline 24kHz)   — 8.8/10 [{t(lang, 'active') if kokoro_ok else t(lang, 'lang_unsupported') if not info.get('kokoro_lang') else t(lang, 'model_missing')}]")
@@ -764,7 +764,7 @@ async def main():
             continue
         if tipo_acao == "roteiro":
             caminho = criar_roteiro_exemplo(pasta)
-            print(f"\n  {Colors.GREEN}[✓] {os.path.basename(caminho)}{Colors.RESET}\n")
+            print(f"\n  {Colors.GREEN}[OK] {os.path.basename(caminho)}{Colors.RESET}\n")
             continue
         if tipo_acao == "digitar":
             alvo = digitar_texto_interativo(pasta, lang)
