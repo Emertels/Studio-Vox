@@ -124,30 +124,31 @@ echo [INFO] Python ativo: %PYTHON_EXE%
 
 rem Testa se os modulos principais estao presentes
 "%PYTHON_EXE%" -c "import numpy, soundfile, edge_tts" >nul 2>&1
-if errorlevel 1 (
-    echo.
-    echo ========================================================================
-    echo   [*] Bibliotecas essenciais ausentes nesta instalacao do Python.
-    echo   [*] Instalando dependencias automaticamente via pip...
-    echo   [*] (numpy, soundfile, edge-tts, speech_recognition, kokoro, etc.)
-    echo   [*] Isso acontece apenas uma vez neste computador. Aguarde...
-    echo ========================================================================
-    echo.
-    "%PYTHON_EXE%" -m pip install --upgrade pip >nul 2>&1
-    if exist "%~dp0requirements.txt" (
-        "%PYTHON_EXE%" -m pip install -r "%~dp0requirements.txt"
-    ) else (
-        "%PYTHON_EXE%" -m pip install numpy soundfile edge-tts SpeechRecognition gTTS pyttsx3 kokoro-onnx piper-tts pymupdf pypdf
-    )
-    echo.
-    echo [OK] Dependencias instaladas com sucesso!
-    echo.
+if not errorlevel 1 goto :executar
+
+echo.
+echo ========================================================================
+echo   [*] Bibliotecas essenciais ausentes nesta instalacao do Python.
+echo   [*] Instalando dependencias automaticamente via pip...
+echo   [*] (numpy, soundfile, edge-tts, speech_recognition, kokoro, etc.)
+echo   [*] Isso acontece apenas uma vez neste computador. Aguarde...
+echo ========================================================================
+echo.
+"%PYTHON_EXE%" -m pip install --upgrade pip >nul 2>&1
+if exist "%~dp0requirements.txt" (
+    "%PYTHON_EXE%" -m pip install -r "%~dp0requirements.txt"
+) else (
+    "%PYTHON_EXE%" -m pip install numpy soundfile edge-tts SpeechRecognition gTTS pyttsx3 kokoro-onnx piper-tts pymupdf pypdf
 )
+echo.
+echo [OK] Dependencias instaladas com sucesso.
+echo.
 
 rem ============================================================
 rem  EXECUCAO DO SCRIPT PRINCIPAL
 rem ============================================================
 :executar
+cls
 "%PYTHON_EXE%" "%~dp0texto_para_audio.py" %*
 set "EXIT_CODE=%ERRORLEVEL%"
 

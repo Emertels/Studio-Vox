@@ -173,7 +173,7 @@ def mostrar_banner(lang):
 
     print()
     print(f"{Colors.CYAN}╔{'═' * largura}╗")
-    print(f"║  🎙️  STUDIOVOX 1.0 — MULTILINGUAL VOICE & TRANSCRIPTION STUDIO          ║")
+    print(f"║  STUDIOVOX 1.0 - MULTILINGUAL VOICE & TRANSCRIPTION STUDIO              ║")
     sub = f"      {t(lang, 'banner_sub')}"
     print(f"║{sub:<{largura}}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
@@ -408,7 +408,7 @@ async def processar(arquivo_texto, motor, voz, velocidade=1.0, lang="pt-BR"):
     sub = f"  {os.path.basename(arquivo_texto)} | {motor.upper()} | {velocidade:.2f}x | {lang}"
     print(f"║{Colors.YELLOW}{sub:<{largura}}{Colors.RESET}{Colors.CYAN}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
-    print(f"  {Colors.YELLOW}📊 {t(lang, 'analysis')}:{Colors.RESET}")
+    print(f"  {Colors.YELLOW}[*] {t(lang, 'analysis')}:{Colors.RESET}")
     print(f"     • {t(lang, 'chars')}: {total_fala} | {t(lang, 'words')}: {total_palavras} | {t(lang, 'pauses')}: {total_silencio:.1f}s")
     print(f"     • {t(lang, 'est_dur')}: ~{tempo_est:.1f} min | {t(lang, 'mode_director') if tem_diretivas else t(lang, 'mode_linear')}")
     print()
@@ -437,7 +437,7 @@ async def processar(arquivo_texto, motor, voz, velocidade=1.0, lang="pt-BR"):
     inicio_t = time.time()
     total_itens = len(elementos)
 
-    print(f"  {Colors.YELLOW}🎬 {t(lang, 'rendering')}{Colors.RESET}")
+    print(f"  {Colors.YELLOW}>> {t(lang, 'rendering')}{Colors.RESET}")
     for i, item in enumerate(elementos, 1):
         barra = barra_progresso(i, total_itens)
         if isinstance(item, SegmentoSilencio):
@@ -461,12 +461,12 @@ async def processar(arquivo_texto, motor, voz, velocidade=1.0, lang="pt-BR"):
 
     print()
     print(f"{Colors.GREEN}╔{'═' * largura}╗")
-    msg = f"  ✅ {t(lang, 'done_title', sec=duracao_total)}"
+    msg = f"  [OK] {t(lang, 'done_title', sec=duracao_total)}"
     print(f"║{msg:<{largura}}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
-    print(f"  {Colors.YELLOW}📁 {t(lang, 'saved_file')}:{Colors.RESET} {os.path.basename(arquivo_saida)} ({tamanho_mb:.1f} MB)")
-    print(f"  {Colors.YELLOW}⏱️ {t(lang, 'final_dur')}:{Colors.RESET} {dur_audio:.1f}s (~{dur_audio/60:.1f} min)")
-    print(f"  {Colors.YELLOW}🔗 {t(lang, 'location')}:{Colors.RESET} {os.path.abspath(arquivo_saida)}")
+    print(f"  {Colors.YELLOW}[ARQUIVO] {t(lang, 'saved_file')}:{Colors.RESET} {os.path.basename(arquivo_saida)} ({tamanho_mb:.1f} MB)")
+    print(f"  {Colors.YELLOW}[DURACAO] {t(lang, 'final_dur')}:{Colors.RESET} {dur_audio:.1f}s (~{dur_audio/60:.1f} min)")
+    print(f"  {Colors.YELLOW}[LOCAL]   {t(lang, 'location')}:{Colors.RESET} {os.path.abspath(arquivo_saida)}")
     return arquivo_saida
 
 
@@ -694,10 +694,10 @@ def menu_pos_producao(arquivo_gerado, lang):
     tit = f"  {t(lang, 'post_title')}"
     print(f"║{Colors.BOLD}{Colors.WHITE}{tit:<{largura}}{Colors.RESET}{Colors.CYAN}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
-    print(f"    {Colors.BOLD}1.{Colors.RESET} 🔊 {t(lang, 'post_1')} {Colors.GREEN}{t(lang, 'default_tag')}{Colors.RESET}")
-    print(f"    {Colors.BOLD}2.{Colors.RESET} 📝 {t(lang, 'post_2')}")
-    print(f"    {Colors.BOLD}3.{Colors.RESET} 🔄 {t(lang, 'post_3')}")
-    print(f"    {Colors.BOLD}0.{Colors.RESET} ❌ {t(lang, 'post_0')}")
+    print(f"    {Colors.BOLD}1.{Colors.RESET} {t(lang, 'post_1')} {Colors.GREEN}{t(lang, 'default_tag')}{Colors.RESET}")
+    print(f"    {Colors.BOLD}2.{Colors.RESET} {t(lang, 'post_2')}")
+    print(f"    {Colors.BOLD}3.{Colors.RESET} {t(lang, 'post_3')}")
+    print(f"    {Colors.BOLD}0.{Colors.RESET} {t(lang, 'post_0')}")
     print()
 
     while True:

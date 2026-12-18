@@ -241,7 +241,7 @@ def transcrever_audio(caminho_audio, salvar_txt=True, aplicar_correcao_google=Tr
     largura = 74
     print()
     print(f"{Colors.CYAN}╔{'═' * largura}╗")
-    tit = f"  🎙️  STUDIO VOX — {t(lang, 'tr_title')}"
+    tit = f"  STUDIOVOX - {t(lang, 'tr_title')}"
     print(f"║{Colors.BOLD}{Colors.WHITE}{tit:<{largura}}{Colors.RESET}{Colors.CYAN}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
     print(f"  {Colors.GRAY}[{t(lang, 'session_label')}]{Colors.RESET} {agora.strftime('%d/%m/%Y %H:%M:%S')} | {t(lang, 'lang_label')}: {info['flag']} {info['name']}")
@@ -340,10 +340,10 @@ def transcrever_audio(caminho_audio, salvar_txt=True, aplicar_correcao_google=Tr
 
     print()
     print(f"{Colors.GREEN}╔{'═' * largura}╗")
-    msg_done = f"  ✅ {t(lang, 'tr_done', sec=duracao_proc)}"
+    msg_done = f"  [OK] {t(lang, 'tr_done', sec=duracao_proc)}"
     print(f"║{msg_done:<{largura}}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
-    print(f"  {Colors.YELLOW}📊 {len(frases_lapidadas)} lines | {total_palavras} {t(lang, 'words').lower()} | {duracao_total:.1f}s{Colors.RESET}")
+    print(f"  {Colors.YELLOW}[STATS] {len(frases_lapidadas)} lines | {total_palavras} {t(lang, 'words').lower()} | {duracao_total:.1f}s{Colors.RESET}")
     print()
     print(f"  {Colors.CYAN}--- {t(lang, 'tr_preview')} ---{Colors.RESET}")
 
@@ -358,8 +358,8 @@ def transcrever_audio(caminho_audio, salvar_txt=True, aplicar_correcao_google=Tr
 
     if caminho_txt:
         print()
-        print(f"  {Colors.YELLOW}📁 {t(lang, 'saved_file')}:{Colors.RESET} {os.path.basename(caminho_txt)}")
-        print(f"  {Colors.YELLOW}🔗 {t(lang, 'location')}:{Colors.RESET} {os.path.abspath(caminho_txt)}")
+        print(f"  {Colors.YELLOW}[ARQUIVO] {t(lang, 'saved_file')}:{Colors.RESET} {os.path.basename(caminho_txt)}")
+        print(f"  {Colors.YELLOW}[LOCAL]   {t(lang, 'location')}:{Colors.RESET} {os.path.abspath(caminho_txt)}")
         print()
         try:
             resp = input(f"  {Colors.YELLOW}{t(lang, 'tr_open')}{Colors.RESET} ").strip().lower()

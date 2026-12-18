@@ -142,6 +142,9 @@ if ($LASTEXITCODE -ne 0) {
     Write-Host "`n[OK] Dependencias instaladas com sucesso!`n" -ForegroundColor Green
 }
 
+# Limpa logs de verificacao/instalacao antes de abrir a interface
+Clear-Host
+
 # Executa o conversor passando todos os argumentos
 & $pythonExe $scriptPath $args
 $exitCode = $LASTEXITCODE

@@ -18,9 +18,9 @@ LANG_ORDER = [
 
 LANGUAGES = {
     "pt-BR": {
-        "name": "Português (Brasil)",
+        "name": "Portugues (Brasil)",
         "short": "PT-BR",
-        "flag": "🇧🇷",
+        "flag": "[PT-BR]",
         "stt_code": "pt-BR",
         "gtts_lang": "pt",
         "gtts_tld": "com.br",
@@ -41,7 +41,7 @@ LANGUAGES = {
     "en-US": {
         "name": "English (United States)",
         "short": "EN-US",
-        "flag": "🇺🇸",
+        "flag": "[EN-US]",
         "stt_code": "en-US",
         "gtts_lang": "en",
         "gtts_tld": "com",
@@ -60,9 +60,9 @@ LANGUAGES = {
         },
     },
     "es-ES": {
-        "name": "Español (España / LatAm)",
+        "name": "Espanol (Espana / LatAm)",
         "short": "ES-ES",
-        "flag": "🇪🇸",
+        "flag": "[ES-ES]",
         "stt_code": "es-ES",
         "gtts_lang": "es",
         "gtts_tld": "es",
@@ -81,9 +81,9 @@ LANGUAGES = {
         },
     },
     "fr-FR": {
-        "name": "Français (France)",
+        "name": "Francais (France)",
         "short": "FR-FR",
-        "flag": "🇫🇷",
+        "flag": "[FR-FR]",
         "stt_code": "fr-FR",
         "gtts_lang": "fr",
         "gtts_tld": "fr",
@@ -103,7 +103,7 @@ LANGUAGES = {
     "de-DE": {
         "name": "Deutsch (Deutschland)",
         "short": "DE-DE",
-        "flag": "🇩🇪",
+        "flag": "[DE-DE]",
         "stt_code": "de-DE",
         "gtts_lang": "de",
         "gtts_tld": "de",
@@ -121,7 +121,7 @@ LANGUAGES = {
     "it-IT": {
         "name": "Italiano (Italia)",
         "short": "IT-IT",
-        "flag": "🇮🇹",
+        "flag": "[IT-IT]",
         "stt_code": "it-IT",
         "gtts_lang": "it",
         "gtts_tld": "it",
@@ -140,9 +140,9 @@ LANGUAGES = {
         },
     },
     "ja-JP": {
-        "name": "日本語 (Japanese)",
+        "name": "Japanese (Nihongo)",
         "short": "JA-JP",
-        "flag": "🇯🇵",
+        "flag": "[JA-JP]",
         "stt_code": "ja-JP",
         "gtts_lang": "ja",
         "gtts_tld": "co.jp",
@@ -160,9 +160,9 @@ LANGUAGES = {
         },
     },
     "ko-KR": {
-        "name": "한국어 (Korean)",
+        "name": "Korean (Hangugeo)",
         "short": "KO-KR",
-        "flag": "🇰🇷",
+        "flag": "[KO-KR]",
         "stt_code": "ko-KR",
         "gtts_lang": "ko",
         "gtts_tld": "co.kr",
@@ -177,9 +177,9 @@ LANGUAGES = {
         "kokoro_voices": {},
     },
     "zh-CN": {
-        "name": "中文 (简体 / Mandarin)",
+        "name": "Chinese (Mandarin)",
         "short": "ZH-CN",
-        "flag": "🇨🇳",
+        "flag": "[ZH-CN]",
         "stt_code": "zh-CN",
         "gtts_lang": "zh-CN",
         "gtts_tld": "com",
@@ -198,9 +198,9 @@ LANGUAGES = {
         },
     },
     "ru-RU": {
-        "name": "Русский (Russian)",
+        "name": "Russian (Russkiy)",
         "short": "RU-RU",
-        "flag": "🇷🇺",
+        "flag": "[RU-RU]",
         "stt_code": "ru-RU",
         "gtts_lang": "ru",
         "gtts_tld": "ru",
@@ -1093,7 +1093,7 @@ def escolher_idioma_inicial(colors, default_lang="pt-BR") -> str:
     largura = 74
     print()
     print(f"{colors.CYAN}╔{'═' * largura}╗{colors.RESET}")
-    tit = "  🌐  STUDIOVOX 1.0 — SELECT LANGUAGE / ESCOLHA O IDIOMA (10)"
+    tit = "  STUDIOVOX 1.0 - SELECT LANGUAGE / ESCOLHA O IDIOMA (10)"
     print(f"{colors.CYAN}║{colors.BOLD}{colors.WHITE}{tit:<{largura}}{colors.RESET}{colors.CYAN}║{colors.RESET}")
     print(f"{colors.CYAN}╚{'═' * largura}╝{colors.RESET}")
     print()
@@ -1106,7 +1106,7 @@ def escolher_idioma_inicial(colors, default_lang="pt-BR") -> str:
             right_code = LANG_ORDER[i + 1]
             right = LANGUAGES[right_code]
             right_txt = f"{i+2:2d}. {right['flag']} {right['name']}"
-            print(f"  {left_txt:<37}  {right_txt}")
+            print(f"  {left_txt:<39}  {right_txt}")
         else:
             print(f"  {left_txt}")
 
