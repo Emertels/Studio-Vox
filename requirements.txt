@@ -1,5 +1,5 @@
 # ============================================================
-#  STUDIO VOX v2.0 - DEPENDENCIAS DO PROJETO
+#  STUDIOVOX 1.0 - DEPENDENCIAS DO PROJETO
 # ============================================================
 
 # Bibliotecas fundamentais de processamento de audio e matrizes

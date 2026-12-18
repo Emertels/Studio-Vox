@@ -1,4 +1,4 @@
-# 🎙️ Studio Vox v3.0 (TextoParaAudio)
+# 🎙️ StudioVox 1.0 (TextoParaAudio)
 
 **Language / Idioma:** [🇧🇷 Português](README.md) | 🇺🇸 English
 

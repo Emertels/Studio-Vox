@@ -1,4 +1,4 @@
-# AGENTS.md — Projeto TextoParaAudio (Studio Vox v2.0)
+# AGENTS.md — Projeto TextoParaAudio (StudioVox 1.0)
 
 > **Contexto para Agentes de IA (Antigravity / Claude / Gemini / Copilot)**:
 > Este documento descreve a arquitetura, regras de negócio, dependências, manobras de contorno (workarounds) e rotinas operacionais deste projeto.
@@ -8,7 +8,7 @@
 
 ## 1. Visão Geral e Arquitetura
 
-O **Studio Vox v2.0** é uma suíte completa de processamento vocal em Português Brasileiro (PT-BR) projetada para operar em duas vias com **zero custo de APIs** e **operação direta na raiz** (sem necessidade de pastas complexas para arquivos de trabalho):
+O **StudioVox 1.0** é uma suíte completa de processamento vocal em Português Brasileiro (PT-BR) projetada para operar em duas vias com **zero custo de APIs** e **operação direta na raiz** (sem necessidade de pastas complexas para arquivos de trabalho):
 
 1. **Texto para Áudio (Text-to-Speech & Roteiro Diretor)**:
    - **Motor 1 - Edge TTS (Microsoft Online)** - Nota 9.2/10: Síntese neural ultra-realista via WebSocket do Edge (`edge_tts`). Vozes: `en-US-AndrewMultilingualNeural`, `pt-BR-FranciscaNeural`, `pt-BR-AntonioNeural`, `pt-BR-ThalitaMultilingualNeural`, `en-US-BrianMultilingualNeural`. Formato: `.mp3`.

@@ -1,6 +1,6 @@
 # ============================================================
 #  I18N.PY - Catalogo de 10 Idiomas, Vozes e Traducoes de UI
-#  Studio Vox v3.0 — Interface e Vozes 100% Multilingues
+#  StudioVox 1.0 — Interface e Vozes 100% Multilingues
 # ============================================================
 
 LANG_ORDER = [
@@ -1093,7 +1093,7 @@ def escolher_idioma_inicial(colors, default_lang="pt-BR") -> str:
     largura = 74
     print()
     print(f"{colors.CYAN}╔{'═' * largura}╗{colors.RESET}")
-    tit = "  🌐  STUDIO VOX v3.0 — SELECT LANGUAGE / ESCOLHA O IDIOMA (10)"
+    tit = "  🌐  STUDIOVOX 1.0 — SELECT LANGUAGE / ESCOLHA O IDIOMA (10)"
     print(f"{colors.CYAN}║{colors.BOLD}{colors.WHITE}{tit:<{largura}}{colors.RESET}{colors.CYAN}║{colors.RESET}")
     print(f"{colors.CYAN}╚{'═' * largura}╝{colors.RESET}")
     print()

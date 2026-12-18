@@ -1,5 +1,5 @@
 # ============================================================
-#  STUDIO VOX v3.0 — MULTILINGUAL VOICE, DIRECTOR & TRANSCRIPTION
+#  STUDIOVOX 1.0 — MULTILINGUAL VOICE, DIRECTOR & TRANSCRIPTION
 #  10 Languages | 5 Free TTS Engines | Audio & Video Support
 # ============================================================
 
@@ -173,7 +173,7 @@ def mostrar_banner(lang):
 
     print()
     print(f"{Colors.CYAN}╔{'═' * largura}╗")
-    print(f"║  🎙️  STUDIO VOX v3.0 — MULTILINGUAL VOICE & TRANSCRIPTION STUDIO        ║")
+    print(f"║  🎙️  STUDIOVOX 1.0 — MULTILINGUAL VOICE & TRANSCRIPTION STUDIO          ║")
     sub = f"      {t(lang, 'banner_sub')}"
     print(f"║{sub:<{largura}}║")
     print(f"╚{'═' * largura}╝{Colors.RESET}")
@@ -499,7 +499,7 @@ def criar_roteiro_exemplo(pasta_raiz):
     caminho = os.path.join(pasta_raiz, "exemplo_roteiro_diretor.txt")
     conteudo = (
         "[inicio: 1.0s]\n"
-        "[voz: francisca] Olá! Este é o Studio Vox v3.0 em modo Diretor multi-vozes.\n"
+        "[voz: francisca] Olá! Este é o StudioVox 1.0 em modo Diretor multi-vozes.\n"
         "[pausa: 0.8s]\n"
         "[voz: andrew] Now switching smoothly to English with neural intonation!\n"
         "[pausa: 0.8s]\n"

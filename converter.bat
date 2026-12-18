@@ -4,7 +4,7 @@ title Studio Vox - Texto para Audio ^& Transcricao
 setlocal EnableDelayedExpansion
 
 rem ============================================================
-rem  STUDIO VOX v2.0 - LAUNCHER INTELIGENTE
+rem  STUDIOVOX 1.0 - LAUNCHER INTELIGENTE
 rem  1. Detecta instalacao existente do Python (prioriza estaveis).
 rem  2. Se nao encontrar Python, baixa e instala a versao mais
 rem     recente oficial do python.org de forma 100% automatica.

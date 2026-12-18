@@ -327,7 +327,7 @@ def transcrever_audio(caminho_audio, salvar_txt=True, aplicar_correcao_google=Tr
         try:
             with open(caminho_txt, "w", encoding="utf-8") as f:
                 f.write("# ============================================================\n")
-                f.write(f"#  STUDIO VOX v3.0 — {info['short']} ({info['name']})\n")
+                f.write(f"#  STUDIOVOX 1.0 — {info['short']} ({info['name']})\n")
                 f.write(f"#  Date   : {agora.strftime('%d/%m/%Y %H:%M:%S')}\n")
                 f.write(f"#  Audio  : {os.path.basename(caminho_audio)}\n")
                 f.write(f"#  Length : {duracao_total:.1f}s ({duracao_total/60:.1f} min)\n")
